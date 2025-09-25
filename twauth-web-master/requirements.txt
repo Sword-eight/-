@@ -1,0 +1,4 @@
+Flask
+gunicorn
+oauth2
+httplib2
